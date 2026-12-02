@@ -458,11 +458,16 @@ export default function ScrollytellingHome() {
           })}
         </div>
 
-        <nav className="story-route-rail" aria-label="站内内容">
-          <a href="/works/">Works</a>
-          <a href="/notes/">Notes</a>
-          <a href="/about/">About</a>
-        </nav>
+        <div className="story-end">
+          <nav className="story-route-rail" aria-label="站内内容">
+            <a href="/works/">Works</a>
+            <a href="/notes/">Notes</a>
+            <a href="/about/">About</a>
+          </nav>
+          <p className="story-end__legal">
+            <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">豫ICP备2024099312号</a>
+          </p>
+        </div>
       </div>
 
       <div className="story-static" aria-hidden={!staticMode}>
@@ -504,6 +509,9 @@ export default function ScrollytellingHome() {
             );
           })}
         </div>
+        <p className="story-static__legal">
+          <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">豫ICP备2024099312号</a>
+        </p>
       </div>
     </section>
   );

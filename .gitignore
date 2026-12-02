@@ -33,3 +33,4 @@ design-qa.md
 # local script caches
 __pycache__/
 *.py[cod]
+.oil-ui/
